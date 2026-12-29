@@ -9,8 +9,8 @@ import cv2
 
 
 MODEL_PATH = os.environ.get("YOLO_MODEL_PATH", r"E:\yolo26\runs\train\train-7\weights\best.pt")
-H_TOP_JSON = os.environ.get("YOLO_CALIB_TOP_JSON", r"C:\Users\Administrator\WorkBuddy\2026-11-14-22-28-26\calib\calib_top_result.json")
-H_BOTTOM_JSON = os.environ.get("YOLO_CALIB_BOTTOM_JSON", r"C:\Users\Administrator\WorkBuddy\2026-11-14-22-28-26\calib\calib_result.json")
+H_TOP_JSON = os.environ.get("YOLO_CALIB_TOP_JSON", "calib/calib_top_result.json")
+H_BOTTOM_JSON = os.environ.get("YOLO_CALIB_BOTTOM_JSON", "calib/calib_bottom_result.json")
 
 Z_TOP = 0.25
 Z_BOTTOM = 0.05
